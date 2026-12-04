@@ -1,0 +1,6 @@
+{
+  "name": "PathPilot",
+  "description": "Personal AI Career OS guiding Indian students from Class 10 confusion to career clarity.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
